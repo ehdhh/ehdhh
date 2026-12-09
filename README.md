@@ -1,6 +1,6 @@
 # 你好，我是 Bruce Fong 👋
 
-26fall UNNC CS硕士研究生 
+26fall UNNC CS硕士研究生，曾在极氪汽车，KN Group实习
 
 学术方向：啥课题简单我水啥，完全学术垃圾一枚🤪
 
