@@ -10,5 +10,5 @@
 
 ## 💻 项目作品
 
-- [学生课堂专注度可视化平台](https://github.com/ehdhh/data-analysis-skill-builder) · 参考博主不知渭河的资料库，一个如何写数据分析skill的skill。
+- [数据分析 Skill 构建器](https://github.com/ehdhh/data-analysis-skill-builder) · 参考博主不知渭河的资料库，一个如何写数据分析skill的skill。
 
